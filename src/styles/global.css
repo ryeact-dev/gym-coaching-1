@@ -274,3 +274,6 @@ img { display: block; max-width: 100%; }
   .logo span { font-size: 8px; }
   .header .btn { padding: 10px 11px; font-size: 13px; }
 }
+@media (max-width: 700px) {
+  .panel.static::after { background: linear-gradient(180deg, rgba(0,0,0,.7) 0%, rgba(0,0,0,.45) 30%, rgba(0,0,0,0) 50%, rgba(0,0,0,.55) 72%, rgba(0,0,0,.92) 100%); }
+}
