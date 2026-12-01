@@ -5,14 +5,14 @@ import Footer from '../../components/Footer.astro';
 import Cta from '../../components/Cta.astro';
 import { chapters } from '../../data/chapters.js';
 ---
-<Layout title="All chapters · Daniel Shaw">
+<Layout title="Client Results & Transformations | Glasgow Personal Trainer" description="Real personal training results from Glasgow and online: fat loss, strength training and muscle building. Shared with each client’s permission.">
   <Header />
   <main>
     <section class="page-head">
       <div class="wrap">
-        <span class="mono y reveal">All chapters</span>
-        <h1 class="display reveal" style="--d:.08s">Every chapter<br />so far.</h1>
-        <p class="reveal" style="--d:.16s">Four clients, each one a twelve-week chapter. Shared with their written permission.</p>
+        <span class="mono y reveal">Client results</span>
+        <h1 class="display reveal" style="--d:.08s">Real clients.<br />Real results.</h1>
+        <p class="reveal" style="--d:.16s">Personal training transformations from Glasgow and online: fat loss, strength training and muscle building. Shared with each client’s written permission.</p>
       </div>
     </section>
     <div class="light">
@@ -22,7 +22,7 @@ import { chapters } from '../../data/chapters.js';
             <div class="thumb" style={`background-image:url(${c.img});background-color:${c.bg}`}>
               <div class="ov"><b class="display">{c.big}</b><span class="highlight">{c.tag}</span></div>
             </div>
-            <div class="meta"><h3>{c.name}, {c.age} · {c.role}</h3><span class="mono dim">Chapter {c.n}</span></div>
+            <div class="meta"><h3>{c.name}, {c.age} · {c.role}</h3><span class="mono dim">Result {c.n}</span></div>
             <p>“{c.quote}”</p>
           </a>
         ))}

@@ -11,13 +11,13 @@ export function getStaticPaths() {
 const { c, next } = Astro.props;
 const s = c.stats;
 ---
-<Layout title={`${c.name}'s chapter · Daniel Shaw`}>
+<Layout title={`${c.name}: ${c.tag} | Personal Training Results`} description={`${c.name}, ${c.age}, ${c.role}: ${c.big} ${c.tag}. Read the full personal training story from Glasgow.`}>
   <Header />
   <main>
     <section class="panel static chapter in">
       <div class="bg" style={`background-image:url(${c.img});background-color:${c.bg}`}></div>
       <div class="num">
-        <span class="mono lab">Chapter {c.n}</span>
+        <span class="mono lab">Result {c.n}</span>
         <h2 class="display">{c.big}</h2>
         <span class="highlight">{c.tag}</span>
       </div>
@@ -37,10 +37,10 @@ const s = c.stats;
           <div><span class="mono dim">Length</span><b>{s.length}</b></div>
         </div>
         <article class="story">
-          <h3 class="reveal">Where we started</h3><p class="reveal">{c.started}</p>
-          <h3 class="reveal">What we changed</h3><p class="reveal">{c.changed}</p>
-          <h3 class="reveal">Where it is now</h3><p class="reveal">{c.now}</p>
-          <small class="mono dim reveal">Shared with the client’s written permission. First names only. Results depend on the person, their start point and how often they train.</small>
+          <h3 class="reveal">The starting point</h3><p class="reveal">{c.started}</p>
+          <h3 class="reveal">The training plan</h3><p class="reveal">{c.changed}</p>
+          <h3 class="reveal">The result</h3><p class="reveal">{c.now}</p>
+          <small class="mono dim reveal">Shared with the client’s written permission. First names only. Results vary with starting point, nutrition and consistency.</small>
         </article>
       </div>
       <Cta />
@@ -48,7 +48,7 @@ const s = c.stats;
 
     <a class="next" href={`/chapters/${next.slug}`}>
       <div class="bg" style={`background-image:url(${next.img});background-color:${next.bg}`}></div>
-      <span class="mono">Next chapter</span>
+      <span class="mono">Next result</span>
       <b class="display">{next.name} →</b>
     </a>
   </main>

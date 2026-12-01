@@ -4,14 +4,17 @@ import '@fontsource-variable/inter-tight';
 import '@fontsource/jetbrains-mono/400.css';
 import '@fontsource/jetbrains-mono/500.css';
 import '../styles/global.css';
-const { title = 'Daniel Shaw · Strength Coach, Glasgow' } = Astro.props;
+const {
+  title = 'Personal Trainer in Glasgow · Strength & Fat Loss Coaching | Daniel Shaw',
+  description = 'Glasgow personal trainer offering 1-to-1 strength training, fat loss coaching and online personal training. Book a free 15-minute consultation.',
+} = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Strength coaching in Glasgow. Four clients, four chapters." />
+    <meta name="description" content={description} />
     <title>{title}</title>
   </head>
   <body>

@@ -14,15 +14,15 @@ import { chapters } from '../data/chapters.js';
       <div class="bg" style="background-image:url(/images/hero.jpg);background-color:#1f2a2b"></div>
       <div class="dim"></div>
       <div class="hero-copy">
-      <p class="mono eyebrow fadein">4 chapters · shared with each client’s permission</p>
+      <p class="mono eyebrow fadein">Personal trainer in Glasgow · 1-to-1 &amp; online coaching</p>
       <h1 class="display">
-        <span class="line"><span>Four clients.</span></span>
-        <span class="line"><span>Four chapters.</span></span>
+        <span class="line"><span>Stronger body.</span></span>
+        <span class="line"><span>Simpler routine.</span></span>
       </h1></div>
-      <span class="tag fadein">Yours could be the fifth.</span>
+      <span class="tag fadein">Strength training that fits your life.</span>
       <div class="cta fadein">
-        <span class="mono">Scroll · 4 chapters ↓</span>
-        <a class="btn" href="#call">Book a 15-min call <span class="arr">→</span></a>
+        <span class="mono">Scroll · client results ↓</span>
+        <a class="btn" href="#call">Book a free consultation <span class="arr">→</span></a>
       </div>
     </section>
 
@@ -31,7 +31,7 @@ import { chapters } from '../data/chapters.js';
         <section class="panel chapter">
           <div class="bg" style={`background-image:url(${c.img});background-color:${c.bg}`}></div>
           <div class="dim"></div>
-          <div class="top mono"><span>Chapter {c.n}</span><span>{c.weeks}</span></div>
+          <div class="top mono"><span>Result {c.n}</span><span>{c.weeks}</span></div>
           <div class="num">
             <h2 class="display">{c.big}</h2>
             <span class="highlight">{c.tag}</span>
@@ -39,44 +39,43 @@ import { chapters } from '../data/chapters.js';
           <div class="quote">
             <p>“{c.quote}”</p>
             <span class="mono">{c.name.toUpperCase()}, {c.age} · {c.role.toUpperCase()}</span>
-            <a href={`/chapters/${c.slug}`}>Read the full chapter →</a>
+            <a href={`/chapters/${c.slug}`}>Read the full story →</a>
           </div>
         </section>
       ))}
     </div>
-    <div class="seeall"><a href="/chapters">See all chapters, with the full numbers →</a></div>
+    <div class="seeall"><a href="/chapters">See all client results, with the full numbers →</a></div>
 
     <section class="light" id="how">
       <div class="wrap section">
-        <p class="mono dim reveal">How a chapter starts</p>
-        <h2 class="h2 reveal" style="margin-top:28px;--d:.08s">Every chapter starts<br />with 15 minutes.</h2>
+        <p class="mono dim reveal">How personal training works</p>
+        <h2 class="h2 reveal" style="margin-top:28px;--d:.08s">Start with a free<br />15-minute consultation.</h2>
         <div class="steps">
-          <div class="step reveal"><span class="mono dim">Frame 01</span><h3>The call</h3><p>15 minutes. Your goal, your week, and one first step you can take even if we never work together.</p></div>
-          <div class="step reveal" style="--d:.12s"><span class="mono dim">Frame 02</span><h3>The plan</h3><p>Three numbers we’ll move together. You pick them. Not ten, three.</p></div>
-          <div class="step reveal" style="--d:.24s"><span class="mono dim">Frame 03</span><h3>The chapter</h3><p>Twelve weeks, every session written down. At the end, you decide if it’s shared here.</p></div>
+          <div class="step reveal"><span class="mono dim">Step 01</span><h3>Free consultation</h3><p>15 minutes by phone or video. We talk through your fitness goals, your weekly routine and any injuries, and you leave with a first step.</p></div>
+          <div class="step reveal" style="--d:.12s"><span class="mono dim">Step 02</span><h3>Your training plan</h3><p>A personalised workout plan built around three goals, with simple nutrition coaching to match. Realistic and easy to track.</p></div>
+          <div class="step reveal" style="--d:.24s"><span class="mono dim">Step 03</span><h3>12-week programme</h3><p>Twelve weeks of 1-to-1 personal training in Glasgow or online, with every session logged in your progress file.</p></div>
         </div>
 
         <div id="packages" style="margin-top:180px">
-          <p class="mono dim reveal">Packages</p>
+          <p class="mono dim reveal">Personal training prices</p>
           <div class="pk-head">
-            <h2 class="h2 reveal">Pick your length.</h2>
-            <span class="mono dim reveal">Prices in GBP · cancel a session 24 h ahead and it moves, free</span>
+            <h2 class="h2 reveal">Choose your coaching package.</h2>
+            <span class="mono dim reveal">Prices in GBP · cancel a session 24 hours ahead and it moves, free</span>
           </div>
           <Plans />
-          </div>
         </div>
       </div>
 
       <div class="wrap coach" id="about">
         <div class="photo reveal" style="background-image:url(/images/coach.jpg);background-position:14% center"></div>
         <div>
-          <span class="mono dim">The coach</span>
-          <h2 class="h2" data-split>I’m Daniel.<br />I keep my list short.</h2>
-          <p class="lede reveal">Two years ago I was the one quitting gyms by February. Writing every session down is what changed it. Now I do it for my clients, and I keep the list small so every chapter gets my full attention.</p>
+          <span class="mono dim">Your personal trainer in Glasgow</span>
+          <h2 class="h2" data-split>Hi, I’m Daniel.<br />Glasgow personal trainer.</h2>
+          <p class="lede reveal">I help busy adults lose fat, build muscle and get stronger with 1-to-1 personal training and online coaching. No gimmicks: a clear plan, honest feedback and a small client list so you get my full attention.</p>
           <div class="facts reveal">
             <div><span>Qualified</span><span>Level 3 Personal Trainer, 2024</span></div>
-            <div><span>Also</span><span>First aid · Kettlebell instructor</span></div>
-            <div><span>Where</span><span>Your gym, Glasgow · or online</span></div>
+            <div><span>Also</span><span>Nutrition coach · Kettlebell instructor</span></div>
+            <div><span>Where</span><span>Glasgow gyms · or online</span></div>
           </div>
         </div>
       </div>
@@ -85,17 +84,17 @@ import { chapters } from '../data/chapters.js';
     <section class="contact" id="call">
       <div class="wrap grid">
         <div>
-          <span class="mono y reveal">Chapter 05</span>
-          <h2 class="h2 reveal" style="--d:.08s">The next chapter<br />could be yours.</h2>
-          <p class="lede reveal" style="--d:.16s">Book a 15-minute call. We talk about your goal and your week, and you leave with a first step, even if we don’t work together.</p>
-          <a class="mail reveal" style="--d:.2s" href="mailto:hello@danielshaw.co.uk">Rather write? hello@danielshaw.co.uk</a>
+          <span class="mono y reveal">Free consultation</span>
+          <h2 class="h2 reveal" style="--d:.08s">Ready to start<br />your 12 weeks?</h2>
+          <p class="lede reveal" style="--d:.16s">Book a free 15-minute consultation. We talk about your fitness goals and your week, and you leave with a first step, whether or not we work together.</p>
+          <a class="mail reveal" style="--d:.2s" href="mailto:hello@danielshaw.co.uk">Prefer email? hello@danielshaw.co.uk</a>
         </div>
         <form class="card reveal" style="--d:.15s">
           <label class="mono">First name</label><input placeholder="Your first name" required />
           <label class="mono">Phone or email</label><input placeholder="So I can reply" required />
-          <label class="mono">Your goal in one line</label><input placeholder="e.g. lift without back pain" />
+          <label class="mono">Your fitness goal</label><input placeholder="e.g. lose 10 kg, build muscle" />
           <p class="note mono">I reply within 24 hours.</p>
-          <button class="btn" type="submit">Book my 15-min call</button>
+          <button class="btn" type="submit">Book my free consultation</button>
         </form>
       </div>
       <Footer />
