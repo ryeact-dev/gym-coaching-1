@@ -202,7 +202,7 @@ img { display: block; max-width: 100%; }
 }
 @media (max-width: 700px) {
   .cards { grid-template-columns: 1fr; } .stats { grid-template-columns: 1fr 1fr; } .panel.static { height: 82vh; }
-  .hero h1 { font-size: 17vw; }
+  .hero h1 { font-size: 15vw; }
   .chapter .num h2 { font-size: 28vw; }
   .chapter .num { top: auto; bottom: 8vh; }
   .chapter .quote { width: auto; left: var(--pad); top: 14vh; }
@@ -250,3 +250,22 @@ img { display: block; max-width: 100%; }
 .tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
 .tags span { border: 1px solid var(--ink); padding: 8px 12px; }
 @media (max-width: 700px) { .about { grid-template-columns: 1fr; } .about .photo { position: static; } .print { grid-template-columns: 1fr; } .timeline .row { grid-template-columns: 1fr; gap: 14px; } .friend { padding: 24px; } }
+
+/* longer-copy fixes */
+.header .btn, .plan .btn, .cta-box .btn { white-space: nowrap; }
+.price { flex-wrap: wrap; row-gap: 4px; }
+@media (max-width: 960px) {
+  .plan { padding: 18px; }
+  .plan h3 { font-size: 26px; margin: 18px 0 22px; }
+  .price b { font-size: 46px; }
+  .plan li { font-size: 16px; margin-bottom: 12px; }
+  .plan .btn { padding: 12px 14px; font-size: 15px; }
+}
+@media (max-width: 700px) {
+  .header { padding: 20px var(--pad); gap: 12px; }
+  .logo b { font-size: 20px; }
+  .logo span { font-size: 9px; letter-spacing: .04em; white-space: nowrap; }
+  .header .btn { padding: 11px 14px; font-size: 14px; }
+  .header .btn .arr { display: none; }
+  .plan .btn { font-size: 16px; padding: 14px 18px; }
+}
